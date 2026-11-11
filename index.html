@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Mehedi Hasan | Software Engineering Portfolio</title>
+  <meta name="description" content="Official portfolio of Md. Mehedi Hasan — Software Engineering Student at Daffodil International University, Youth Leader, and Photographer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Background Ambient Glows -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-dot"></span>
+        Mehedi<span class="brand-accent">.dev</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#courses">Courses</a>
+        <a href="#clubs">Clubs</a>
+        <a href="#photography">Photography</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <!-- 5-Theme Switcher Palette -->
+        <div class="theme-switcher" id="themeSwitcher" role="group" aria-label="Select Website Theme">
+          <button class="theme-dot active" data-theme-val="midnight" title="Midnight Cyber (Default)">🌙</button>
+          <button class="theme-dot" data-theme-val="daylight" title="Alabaster Daylight">☀️</button>
+          <button class="theme-dot" data-theme-val="emerald" title="Aurora Emerald">🌲</button>
+          <button class="theme-dot" data-theme-val="amethyst" title="Sunset Amethyst">🔮</button>
+          <button class="theme-dot" data-theme-val="espresso" title="Warm Espresso Gold">☕</button>
+        </div>
+        <a href="assets/Md_Mehedi_Hasan_CV.pdf" download="Md_Mehedi_Hasan_CV.pdf" class="btn btn-primary btn-sm">
+          Download CV ↓
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Formal Header Badge & Clean Portrait Without Floating Badges) -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill" id="formalBadge">
+            <span class="pulse-dot"></span>
+            B.Sc. in Software Engineering • Daffodil International University
+          </div>
+          <h1 class="hero-title" id="heroName">Md. Mehedi Hasan</h1>
+          <p class="hero-role" id="heroRole">Software Engineering Student & Youth Leader</p>
+          <p class="hero-bio" id="heroBio">
+            Hi, I am Md. Mehedi Hasan, a Software Engineering student at Daffodil International University. Beyond coding and building software projects, I enjoy leading volunteer teams, participating in campus clubs, traveling, and capturing nature and everyday moments through photography.
+          </p>
+
+          <div class="hero-cta">
+            <a href="assets/Md_Mehedi_Hasan_CV.pdf" download="Md_Mehedi_Hasan_CV.pdf" class="btn btn-primary" id="downloadCvHero">
+              <span>📄 Download CV</span>
+            </a>
+            <a href="#projects" class="btn btn-glass">
+              <span>🚀 View Projects</span>
+            </a>
+            <button class="btn btn-glass" id="openAiChatHero">
+              <span>🤖 Ask Mehedi AI</span>
+            </button>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-strip">
+            <a href="https://www.linkedin.com/in/md-mehedi-hasan-052a5834a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-pill" id="linkedinHero">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://www.facebook.com/share/1bwu3UDHQ5/" target="_blank" rel="noopener noreferrer" class="social-pill" id="facebookHero">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a href="mailto:251-35-322@diu.edu.bd" class="social-pill" id="emailHero">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>251-35-322@diu.edu.bd</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Clean Portrait Frame (No Cluttered Number Overlays) -->
+        <div class="hero-visual">
+          <div class="portrait-card">
+            <img src="assets/profile.jpg" alt="Md. Mehedi Hasan at DIU Campus" class="portrait-img" id="heroAvatar" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bio & Shape-Morphing Iconic Skills Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About & Capabilities</span>
+          <h2 class="section-title">Simple Bio & Interactive Skill Icons</h2>
+          <p class="section-subtitle">Move your cursor across any skill or hobby badge below to watch it dynamically morph shapes.</p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card bento-bio">
+            <h3>Who I Am</h3>
+            <p id="aboutBioText">
+              Hi, I am Md. Mehedi Hasan, a Software Engineering student at Daffodil International University. Beyond coding and building software projects, I enjoy leading volunteer teams, participating in campus clubs, traveling, and capturing nature and everyday moments through photography.
+            </p>
+            <div class="quick-facts">
+              <div class="fact-item">
+                <span class="fact-label">Program</span>
+                <span class="fact-val">B.Sc. in Software Engineering</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label">Location</span>
+                <span class="fact-val">Savar, Dhaka</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label">Languages</span>
+                <span class="fact-val">Bangla & English</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card bento-photo">
+            <img src="assets/travel-portrait.jpg" alt="Md. Mehedi Hasan Exploring Nature" class="bento-img" />
+            <div class="bento-photo-caption">Exploring rivers, hills & nature across Bangladesh</div>
+          </div>
+
+          <div class="bento-card bento-skills morph-panel">
+            <div class="panel-head">
+              <span class="panel-icon">⚡</span>
+              <h3>Software & IT Skills</h3>
+            </div>
+            <div class="iconic-chip-cloud" id="itSkillsGroup"></div>
+          </div>
+
+          <div class="bento-card bento-capabilities morph-panel">
+            <div class="panel-head">
+              <span class="panel-icon">🌟</span>
+              <h3>Leadership & Hobbies</h3>
+            </div>
+            <div class="iconic-chip-cloud" id="capabilitiesGroup"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Software Engineering Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Portfolio Showcase</span>
+          <h2 class="section-title">Software Projects</h2>
+          <p class="section-subtitle">3 Completed software projects built with C and Java, plus 1 active digital governance web portal currently in development.</p>
+        </div>
+
+        <div class="projects-showcase" id="projectsGrid">
+          <!-- Dynamically populated from data.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Section with Institution Campus Background Pictures & Official Website Links -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">University, College & School</h2>
+          <p class="section-subtitle">Click on any institution below to visit their official website and explore my educational background.</p>
+        </div>
+
+        <div class="edu-grid" id="educationGrid">
+          <!-- Dynamically populated from data.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Redesigned Non-Boxy Courses Section (6 Running Courses + 26 Completed Courses) -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Curriculum</span>
+          <h2 class="section-title">Running & Completed Courses</h2>
+          <p class="section-subtitle">Currently enrolled in <strong>6 Running Courses</strong> this semester with <strong>26 Completed Courses</strong> across Semesters 1 to 5.</p>
+        </div>
+
+        <!-- Spotlight Strip for the 6 Running Courses -->
+        <div class="running-spotlight-wrapper">
+          <div class="spotlight-header">
+            <div class="spotlight-title-group">
+              <span class="live-indicator"></span>
+              <h3>Currently Running Courses (6 Active)</h3>
+            </div>
+            <span class="spotlight-credits">14 Total Running Credits</span>
+          </div>
+          <div class="running-ribbon" id="runningCoursesRibbon">
+            <!-- Dynamically populated with the 6 Running Courses -->
+          </div>
+        </div>
+
+        <!-- Sleek Interactive Filter & Streamlined List for All / Completed Courses -->
+        <div class="course-explorer">
+          <div class="course-controls">
+            <div class="filter-tabs" id="courseFilterTabs">
+              <button class="filter-btn active" data-filter="all">All Courses (32)</button>
+              <button class="filter-btn" data-filter="Running">🟢 Running Courses (6)</button>
+              <button class="filter-btn" data-filter="Completed">✅ Completed Courses (26)</button>
+            </div>
+            <div class="course-search-wrap">
+              <input type="text" id="courseSearchInput" placeholder="Search course name or code (e.g., SE 232, STA 101, GE 235)..." />
+            </div>
+          </div>
+
+          <div class="course-stream" id="coursesStream">
+            <!-- Dynamically populated sleek pill-rows instead of boring boxes -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Present Clubs & Past Leadership Experience -->
+    <section class="section" id="clubs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Community & Extracurriculars</span>
+          <h2 class="section-title">Present Clubs & Leadership Experience</h2>
+          <p class="section-subtitle">Active involvement in Daffodil International University clubs alongside past youth leadership at the Bangladesh Red Crescent Society.</p>
+        </div>
+
+        <div class="clubs-grid" id="clubsGrid">
+          <!-- Dynamically populated from data.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobby Photography Gallery -->
+    <section class="section" id="photography">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Hobby & Visual Stories</span>
+          <h2 class="section-title">Captured by Mehedi</h2>
+          <p class="section-subtitle">A curated gallery of nature, skies, heritage architecture, and everyday moments I have photographed.</p>
+        </div>
+
+        <div class="filter-tabs photo-tabs" id="photoFilterTabs">
+          <button class="filter-btn active" data-category="all">All Captures (8)</button>
+          <button class="filter-btn" data-category="Nature & Water">Nature & Water</button>
+          <button class="filter-btn" data-category="Sunset & Sky">Sunset & Sky</button>
+          <button class="filter-btn" data-category="Architecture">Architecture</button>
+          <button class="filter-btn" data-category="Landscape">Landscape</button>
+          <button class="filter-btn" data-category="Floral">Floral</button>
+        </div>
+
+        <div class="photo-grid" id="photoGrid">
+          <!-- Dynamically populated from data.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & CV Download Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-tag">Get In Touch</span>
+            <h2>Let's Connect & Collaborate</h2>
+            <p>Whether you want to discuss software engineering projects, campus club activities, or photography, feel free to reach out through LinkedIn, Facebook, or university email.</p>
+
+            <div class="contact-links">
+              <a href="mailto:251-35-322@diu.edu.bd" class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <small>University Email</small>
+                  <strong>251-35-322@diu.edu.bd</strong>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/md-mehedi-hasan-052a5834a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-icon">💼</span>
+                <div>
+                  <small>LinkedIn Profile</small>
+                  <strong>Md. Mehedi Hasan ↗</strong>
+                </div>
+              </a>
+              <a href="https://www.facebook.com/share/1bwu3UDHQ5/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-icon">🌐</span>
+                <div>
+                  <small>Facebook Profile</small>
+                  <strong>Connect on Facebook ↗</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-cta-box">
+            <h3>Ready to Review My Full Profile?</h3>
+            <p>Download my clean, privacy-safe CV in PDF format with one click.</p>
+            <a href="assets/Md_Mehedi_Hasan_CV.pdf" download="Md_Mehedi_Hasan_CV.pdf" class="btn btn-primary btn-lg">
+              📥 Download CV (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>© 2026 <strong>Md. Mehedi Hasan</strong>. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer">DIU</a>
+        <a href="https://www.anandamohangovtcollege.edu.bd/" target="_blank" rel="noopener noreferrer">Ananda Mohan College</a>
+        <a href="http://www.mzs.edu.bd/" target="_blank" rel="noopener noreferrer">Mymensingh Zilla School</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Photography -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-caption">
+        <span class="lightbox-cat" id="lightboxCat"></span>
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive AI Chatbot Widget -->
+  <div class="ai-widget" id="aiWidget">
+    <button class="ai-fab" id="aiToggleBtn" aria-label="Open AI Assistant">
+      <span class="ai-fab-icon">🤖</span>
+      <span class="ai-fab-text">Ask Mehedi AI</span>
+    </button>
+
+    <div class="ai-chat-window" id="aiChatWindow" aria-hidden="true">
+      <div class="ai-chat-header">
+        <div class="ai-header-info">
+          <img src="assets/profile.jpg" alt="Mehedi AI" class="ai-avatar" />
+          <div>
+            <h4>Mehedi's AI Assistant</h4>
+            <span class="ai-online">● Online — Ask anything about me!</span>
+          </div>
+        </div>
+        <button class="ai-close-btn" id="aiCloseBtn" aria-label="Close chat">✕</button>
+      </div>
+
+      <div class="ai-chat-messages" id="aiMessages">
+        <div class="chat-msg bot-msg">
+          Hi! 👋 I'm Mehedi's AI assistant. Ask me about his 4 software projects, 6 running courses, 26 completed courses, education links, present clubs, or skills!
+        </div>
+      </div>
+
+      <div class="ai-quick-prompts" id="aiQuickPrompts">
+        <button class="prompt-chip" data-q="What are his 6 running courses?">6 Running Courses?</button>
+        <button class="prompt-chip" data-q="Tell me about his projects.">His 4 Projects?</button>
+        <button class="prompt-chip" data-q="Tell me about his school, college, and university.">Education & Links</button>
+        <button class="prompt-chip" data-q="Which clubs is he in at present?">Present Clubs?</button>
+        <button class="prompt-chip" data-q="How can I contact him or download his CV?">Contact & CV</button>
+      </div>
+
+      <form class="ai-chat-input" id="aiChatForm">
+        <input type="text" id="aiInput" placeholder="Ask a question about Mehedi..." autocomplete="off" required />
+        <button type="submit" aria-label="Send message">➤</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

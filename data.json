@@ -1,0 +1,539 @@
+{
+  "profile": {
+    "name": "Md. Mehedi Hasan",
+    "role": "Software Engineering Student & Youth Leader",
+    "formalBadge": "B.Sc. in Software Engineering • Daffodil International University",
+    "bio": "Hi, I am Md. Mehedi Hasan, a Software Engineering student at Daffodil International University. Beyond coding and building software projects, I enjoy leading volunteer teams, participating in campus clubs, traveling, and capturing nature and everyday moments through photography.",
+    "location": "Savar, Dhaka, Bangladesh",
+    "email": "251-35-322@diu.edu.bd",
+    "studentId": "251-35-322",
+    "avatar": "assets/profile.jpg",
+    "secondaryPhoto": "assets/travel-portrait.jpg",
+    "cvUrl": "assets/Md_Mehedi_Hasan_CV.pdf",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/md-mehedi-hasan-052a5834a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "facebook": "https://www.facebook.com/share/1bwu3UDHQ5/",
+      "email": "mailto:251-35-322@diu.edu.bd"
+    }
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "GramSheba: Union Parishad Digital Service Portal",
+      "tech": "Web & Digital Governance",
+      "status": "Working on it",
+      "icon": "🏛️",
+      "description": "A digital service portal designed for local Union Parishad offices so villagers can easily apply for certificates, pay fees online, and get SMS updates from home.",
+      "highlights": [
+        "Online Certificate Applications",
+        "Digital Fee Payment",
+        "Automated SMS Alerts"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Smart Library Management System",
+      "tech": "With Java (OOP)",
+      "status": "Completed",
+      "icon": "📚",
+      "description": "An object-oriented Java application that makes it easy to catalog books, register student members, and track book borrowing and returns automatically.",
+      "highlights": [
+        "Book Cataloging & Search",
+        "Member Registration",
+        "Automated Borrow & Return"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Smart Online Shopping System",
+      "tech": "With Java (OOP)",
+      "status": "Completed",
+      "icon": "🛒",
+      "description": "A user-friendly digital shopping system in Java where customers can browse products, manage their shopping cart, and complete smooth order checkouts.",
+      "highlights": [
+        "Product Catalog Browsing",
+        "Interactive Cart Management",
+        "Instant Order Checkout"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Medical Store Management",
+      "tech": "With C Program",
+      "status": "Completed",
+      "icon": "💊",
+      "description": "A simple and fast console application built with C to manage medicine stock, check expiry dates, and generate customer billing records for a pharmacy.",
+      "highlights": [
+        "Medicine Inventory Tracking",
+        "Expiry Date Alerts",
+        "Fast Customer Billing"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Software Engineering (B.Sc.)",
+      "institution": "Daffodil International University, Daffodil Smart City",
+      "group": "Software Engineering",
+      "result": "CGPA 3.95 (Previous Semester)",
+      "duration": "2025 – 2028",
+      "board": "Daffodil Smart City, Ashulia",
+      "website": "https://daffodilvarsity.edu.bd/",
+      "bgImage": "assets/diu-campus.jpg",
+      "badge": "University"
+    },
+    {
+      "degree": "Higher Secondary Certificate (H.S.C.)",
+      "institution": "Govt. Ananda Mohan College, Mymensingh",
+      "group": "Science",
+      "result": "GPA 5.00",
+      "duration": "2021 – 2023",
+      "board": "Mymensingh Board",
+      "website": "https://www.anandamohangovtcollege.edu.bd/",
+      "bgImage": "assets/amc-campus.jpg",
+      "badge": "College"
+    },
+    {
+      "degree": "Secondary School Certificate (S.S.C.)",
+      "institution": "Mymensingh Zilla School, Mymensingh",
+      "group": "Science",
+      "result": "GPA 5.00",
+      "duration": "2019 – 2021",
+      "board": "Mymensingh Board",
+      "website": "http://www.mzs.edu.bd/",
+      "bgImage": "assets/mzs-campus.jpg",
+      "badge": "School"
+    }
+  ],
+  "courses": [
+    {
+      "semester": "Current Semester",
+      "code": "STA 135 / STA 101",
+      "name": "Probability & Statistics in Software Engineering / Statistics I",
+      "credit": 3,
+      "status": "Running"
+    },
+    {
+      "semester": "Current Semester",
+      "code": "SE 232",
+      "name": "Operating System & System Programming",
+      "credit": 3,
+      "status": "Running"
+    },
+    {
+      "semester": "Current Semester",
+      "code": "SE 233",
+      "name": "Operating System & System Programming Lab",
+      "credit": 1,
+      "status": "Running"
+    },
+    {
+      "semester": "Current Semester",
+      "code": "SE 231",
+      "name": "System Analysis & Design Capstone Project",
+      "credit": 3,
+      "status": "Running"
+    },
+    {
+      "semester": "Current Semester",
+      "code": "SE 235",
+      "name": "Desktop & Web Programming",
+      "credit": 3,
+      "status": "Running"
+    },
+    {
+      "semester": "Current Semester",
+      "code": "SE 236",
+      "name": "Desktop & Web Programming Lab",
+      "credit": 1,
+      "status": "Running"
+    },
+    {
+      "semester": "Semester 5",
+      "code": "GE 235",
+      "name": "Principles of Accounting, Business & Economics",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 5",
+      "code": "SE 214",
+      "name": "Algorithms Design & Analysis",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 5",
+      "code": "SE 215",
+      "name": "Algorithms Design & Analysis Lab",
+      "credit": 1,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 5",
+      "code": "SE 216",
+      "name": "Object Oriented Programming",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 5",
+      "code": "SE 217",
+      "name": "Object Oriented Programming Lab",
+      "credit": 1,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 5",
+      "code": "SE 411",
+      "name": "Software Project Management & Documentation",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 4",
+      "code": "SE 133",
+      "name": "Software Development Capstone Project",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 4",
+      "code": "SE 223",
+      "name": "Database Systems",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 4",
+      "code": "SE 224",
+      "name": "Database Systems Lab",
+      "credit": 1,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 4",
+      "code": "SE 222",
+      "name": "Computer Architecture",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 4",
+      "code": "GE 115 / AOL 101",
+      "name": "Art of Living",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 3",
+      "code": "SE 213",
+      "name": "Digital Electronics & Logic Design",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 3",
+      "code": "SE 123",
+      "name": "Discrete Mathematics",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 3",
+      "code": "MAT 134 / MAT 102",
+      "name": "Math-II: Linear Algebra & Fourier Analysis / Mathematics II",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 3",
+      "code": "SE 131",
+      "name": "Data Structure",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 3",
+      "code": "SE 132",
+      "name": "Data Structure Lab",
+      "credit": 1,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 2",
+      "code": "MAT 124 / MAT 101",
+      "name": "Math-I: Calculus & Geometry / Mathematics I",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 2",
+      "code": "SE 121",
+      "name": "Structured Programming",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 2",
+      "code": "SE 122",
+      "name": "Structured Programming Lab",
+      "credit": 1,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 2",
+      "code": "PHY 125 / PHY 101",
+      "name": "Physics: Mechanics, Electromagnetism & Waves / Physics I",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 2",
+      "code": "SE 212",
+      "name": "Software Requirement Specifications & Analysis",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 1",
+      "code": "SE 111",
+      "name": "Computer Fundamentals",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 1",
+      "code": "SE 112",
+      "name": "Computer Fundamentals Lab",
+      "credit": 1,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 1",
+      "code": "SE 113",
+      "name": "Introduction to Software Engineering",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 1",
+      "code": "ENG 114 / ENG 101",
+      "name": "English Reading, Writing Skills & Public Speaking / English I",
+      "credit": 3,
+      "status": "Completed"
+    },
+    {
+      "semester": "Semester 1",
+      "code": "GE 314 / BNS 101",
+      "name": "Bangladesh Studies",
+      "credit": 3,
+      "status": "Completed"
+    }
+  ],
+  "clubsAndLeadership": [
+    {
+      "role": "General Member",
+      "organization": "DIU Voluntary Service Club",
+      "location": "Daffodil International University",
+      "duration": "Present",
+      "status": "Active Now",
+      "highlights": [
+        "Actively participating in university volunteer drives, campus events, and social welfare initiatives.",
+        "Collaborating with student members to support community outreach programs."
+      ]
+    },
+    {
+      "role": "General Member",
+      "organization": "Rotaract Club of Daffodil International University",
+      "location": "Daffodil International University",
+      "duration": "Present",
+      "status": "Active Now",
+      "highlights": [
+        "Engaging in youth leadership development, professional networking, and service-above-self projects.",
+        "Contributing to campus-level social awareness and community building campaigns."
+      ]
+    },
+    {
+      "role": "President",
+      "organization": "Bangladesh Red Crescent Society, Mymensingh Zilla Unit",
+      "location": "Mymensingh",
+      "duration": "2019 – 2021",
+      "status": "Past Leadership",
+      "highlights": [
+        "Led and managed student volunteer teams in organizing local youth activities and social welfare programs.",
+        "Coordinated health awareness campaigns, first aid services, and school-level emergency response preparations.",
+        "Managed day-to-day operations, assigned tasks to volunteers, and maintained coordination with organization supervisors."
+      ]
+    }
+  ],
+  "skills": {
+    "softwareAndIT": [
+      {
+        "name": "Software Engineering",
+        "icon": "💻",
+        "shape": "morph-blob"
+      },
+      {
+        "name": "C Programming",
+        "icon": "⚙️",
+        "shape": "morph-hex"
+      },
+      {
+        "name": "Object-Oriented Java",
+        "icon": "☕",
+        "shape": "morph-leaf"
+      },
+      {
+        "name": "Data Structures & Algorithms",
+        "icon": "🧩",
+        "shape": "morph-diamond"
+      },
+      {
+        "name": "Database Systems",
+        "icon": "🗄️",
+        "shape": "morph-wave"
+      },
+      {
+        "name": "HTML5, CSS3 & JavaScript",
+        "icon": "🌐",
+        "shape": "morph-blob"
+      },
+      {
+        "name": "Operating Systems",
+        "icon": "🖥️",
+        "shape": "morph-hex"
+      },
+      {
+        "name": "Microsoft Office Suite",
+        "icon": "📊",
+        "shape": "morph-leaf"
+      },
+      {
+        "name": "Canva Visual Design",
+        "icon": "🎨",
+        "shape": "morph-diamond"
+      },
+      {
+        "name": "Zoom Coordination",
+        "icon": "📹",
+        "shape": "morph-wave"
+      },
+      {
+        "name": "Data Entry & Analytics",
+        "icon": "⌨️",
+        "shape": "morph-blob"
+      }
+    ],
+    "capabilitiesAndHobbies": [
+      {
+        "name": "Team Leadership",
+        "icon": "👑",
+        "shape": "morph-leaf"
+      },
+      {
+        "name": "Volunteer Training",
+        "icon": "🤝",
+        "shape": "morph-blob"
+      },
+      {
+        "name": "Effective Communication",
+        "icon": "🎙️",
+        "shape": "morph-hex"
+      },
+      {
+        "name": "Time Management",
+        "icon": "⏱️",
+        "shape": "morph-diamond"
+      },
+      {
+        "name": "Project Coordination",
+        "icon": "📌",
+        "shape": "morph-wave"
+      },
+      {
+        "name": "Photography",
+        "icon": "📸",
+        "shape": "morph-blob"
+      },
+      {
+        "name": "Traveling",
+        "icon": "✈️",
+        "shape": "morph-leaf"
+      },
+      {
+        "name": "Bicycling",
+        "icon": "🚴",
+        "shape": "morph-hex"
+      },
+      {
+        "name": "Sports",
+        "icon": "⚽",
+        "shape": "morph-diamond"
+      },
+      {
+        "name": "Teaching",
+        "icon": "👨‍🏫",
+        "shape": "morph-wave"
+      }
+    ]
+  },
+  "photography": [
+    {
+      "id": 1,
+      "title": "Serene Lake & Drifting Clouds",
+      "category": "Nature & Water",
+      "image": "assets/photography/photo-1.jpg",
+      "caption": "Clear blue skies and fluffy white clouds reflecting over calm lake waters."
+    },
+    {
+      "id": 2,
+      "title": "Riverside Green Walkway",
+      "category": "Landscape",
+      "image": "assets/photography/photo-2.jpg",
+      "caption": "Lush green trees lining a peaceful riverside walkway under soft clouds."
+    },
+    {
+      "id": 3,
+      "title": "Horizon Reflections",
+      "category": "Nature & Water",
+      "image": "assets/photography/photo-3.jpg",
+      "caption": "Distant green hills meeting crystal water ripples and cloud reflections."
+    },
+    {
+      "id": 4,
+      "title": "Sixty Dome Mosque Heritage",
+      "category": "Architecture",
+      "image": "assets/photography/photo-4.jpg",
+      "caption": "Historic terracotta brickwork and arched domes framed by greenery."
+    },
+    {
+      "id": 5,
+      "title": "Urban Sunset Glow",
+      "category": "Sunset & Sky",
+      "image": "assets/photography/photo-5.jpg",
+      "caption": "Fiery orange sunset breaking through evening clouds above a busy street."
+    },
+    {
+      "id": 6,
+      "title": "Blooming Roses",
+      "category": "Floral",
+      "image": "assets/photography/photo-6.jpg",
+      "caption": "Vibrant pink, blush, and yellow roses captured in natural light."
+    },
+    {
+      "id": 7,
+      "title": "Golden Hour Puddle Reflections",
+      "category": "Sunset & Sky",
+      "image": "assets/photography/photo-7.jpg",
+      "caption": "Dramatic amber twilight sky mirrored in rainwater puddles across an open field."
+    },
+    {
+      "id": 8,
+      "title": "Indigo Twilight Palm",
+      "category": "Sunset & Sky",
+      "image": "assets/photography/photo-8.jpg",
+      "caption": "Tall palm tree silhouette standing against a deep purple-blue evening sky."
+    }
+  ]
+}

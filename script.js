@@ -937,6 +937,21 @@ function generateAIResponse(query, data) {
     return `Here is Mehedi's educational background:<br/>• <strong>University:</strong> B.Sc. in Software Engineering at <a href="https://daffodilvarsity.edu.bd/" target="_blank" style="color:var(--accent-primary)">Daffodil International University</a> (CGPA 3.95 in previous semester)<br/>• <strong>College (H.S.C.):</strong> Science at <a href="https://www.anandamohangovtcollege.edu.bd/" target="_blank" style="color:var(--accent-primary)">Govt. Ananda Mohan College</a> (GPA 5.00, 2021–2023)<br/>• <strong>School (S.S.C.):</strong> Science at <a href="http://www.mzs.edu.bd/" target="_blank" style="color:var(--accent-primary)">Mymensingh Zilla School</a> (GPA 5.00, 2019–2021)`;
   }
 
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+});
+
+document.addEventListener('keydown', function(e) {
+    if (e.ctrlKey && (e.keyCode === 67 || e.keyCode === 85 || e.keyCode === 73 || e.keyCode === 83)) {
+        e.preventDefault();
+        alert("This action is restricted!");
+    }
+    if (e.keyCode === 123) {
+        e.preventDefault();
+        return false;
+    }
+});
+
   // Hobby & Photography
   if (q.includes("photo") || q.includes("hobby") || q.includes("hobbies") || q.includes("interest") || q.includes("capture") || q.includes("travel")) {
     return `Mehedi's hobbies include <strong>photography, traveling, bicycling, sports, and teaching</strong>. You can explore 8 of his captured photographs in the <strong>Photography</strong> section!`;

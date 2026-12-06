@@ -528,7 +528,6 @@
       "image": "assets/photography/photo-7.jpg",
       "caption": "Dramatic amber twilight sky mirrored in rainwater puddles across an open field."
     },
-
     {
       "id": 8,
       "title": "Indigo Twilight Palm",
@@ -536,62 +535,62 @@
       "image": "assets/photography/photo-8.jpg",
       "caption": "Tall palm tree silhouette standing against a deep purple-blue evening sky."
     }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "title": "Introduction to Linux (LFS101)",
+      "issuer": "The Linux Foundation",
+      "category": "Technical",
+      "date": "November 13, 2026",
+      "badgeType": "Completion",
+      "credentialId": "LF-c2ztryrsed",
+      "image": "assets/certificates/cert-linux-lfs101.png",
+      "description": "Completed The Linux Foundation's LFS101 course covering Linux command-line fundamentals and open-source workflows."
+    },
+    {
+      "id": 2,
+      "title": "Cyber Security Career Roadmap Workshop",
+      "issuer": "Cyber Security Centre (CSC), DIU",
+      "category": "Technical",
+      "date": "October 13, 2026",
+      "badgeType": "Participation",
+      "credentialId": "DIU-CSC-2026",
+      "image": "assets/certificates/cert-csc-workshop.png",
+      "description": "Actively participated in the Cyber Security Career Roadmap Workshop organized by CSC at Daffodil International University."
+    },
+    {
+      "id": 3,
+      "title": "Volunteer — Day Long Seminar on Career Planning Roadmap",
+      "issuer": "Dept. of SWE, Daffodil International University",
+      "category": "Leadership & Volunteering",
+      "date": "April 16, 2026",
+      "badgeType": "Appreciation",
+      "credentialId": "DIU-SWE-VOL-2026",
+      "image": "assets/certificates/cert-seminar-volunteer.png",
+      "description": "Recognized with a Certificate of Appreciation for valuable support and dedication as an event volunteer at DIU."
+    },
+    {
+      "id": 4,
+      "title": "Day Long Seminar on Career Planning Roadmap",
+      "issuer": "Dept. of SWE, Daffodil International University",
+      "category": "Academic & Seminar",
+      "date": "April 16, 2026",
+      "badgeType": "Achievement",
+      "credentialId": "DIU-SWE-ACH-2026",
+      "image": "assets/certificates/cert-seminar-participant.png",
+      "description": "Awarded a Certificate of Achievement for active participation in the Day Long Seminar on Career Planning Roadmap."
+    },
+    {
+      "id": 5,
+      "title": "Marathon 2025",
+      "issuer": "DIU Voluntary Service Club",
+      "category": "Sports & Volunteering",
+      "date": "2025",
+      "badgeType": "Completion",
+      "credentialId": "DIU-MARATHON-2025",
+      "image": "assets/certificates/cert-marathon-2025.jpeg",
+      "description": "Completed the Marathon Run organized by DIU Voluntary Service Club as part of Tarunner Mohotsob 2025."
+    }
   ]
-     "certifications": [
-  {
-    "id": 1,
-    "title": "Introduction to Linux (LFS101)",
-    "issuer": "The Linux Foundation",
-    "category": "Technical",
-    "date": "November 13, 2026",
-    "badgeType": "Completion",
-    "credentialId": "LF-c2ztryrsed",
-    "image": "assets/certificates/cert-linux-lfs101.jpg",
-    "description": "Completed The Linux Foundation's LFS101 course covering Linux command-line fundamentals and open-source workflows."
-  },
-  {
-    "id": 2,
-    "title": "Cyber Security Career Roadmap Workshop",
-    "issuer": "Cyber Security Centre (CSC), DIU",
-    "category": "Technical",
-    "date": "October 13, 2026",
-    "badgeType": "Participation",
-    "credentialId": "DIU-CSC-2026",
-    "image": "assets/certificates/cert-csc-workshop.jpg",
-    "description": "Actively participated in the Cyber Security Career Roadmap Workshop organized by CSC at Daffodil International University."
-  },
-  {
-    "id": 3,
-    "title": "Volunteer — Day Long Seminar on Career Planning Roadmap",
-    "issuer": "Dept. of SWE, Daffodil International University",
-    "category": "Leadership & Volunteering",
-    "date": "April 16, 2026",
-    "badgeType": "Appreciation",
-    "credentialId": "DIU-SWE-VOL-2026",
-    "image": "assets/certificates/cert-seminar-volunteer.jpg",
-    "description": "Recognized with a Certificate of Appreciation for valuable support and dedication as an event volunteer at DIU."
-  },
-  {
-    "id": 4,
-    "title": "Day Long Seminar on Career Planning Roadmap",
-    "issuer": "Dept. of SWE, Daffodil International University",
-    "category": "Academic & Seminar",
-    "date": "April 16, 2026",
-    "badgeType": "Achievement",
-    "credentialId": "DIU-SWE-ACH-2026",
-    "image": "assets/certificates/cert-seminar-participant.jpg",
-    "description": "Awarded a Certificate of Achievement for active participation in the Day Long Seminar on Career Planning Roadmap."
-  },
-  {
-    "id": 5,
-    "title": "Marathon Run — তারুণ্যের মহোৎসব-২০২৫",
-    "issuer": "DIU Voluntary Service Club (DIUVSC)",
-    "category": "Leadership & Volunteering",
-    "date": "May 2025",
-    "badgeType": "Participation",
-    "credentialId": "DIUVSC-2025",
-    "image": "assets/certificates/cert-marathon-2025.jpg",
-    "description": "Completed the Marathon Run organized by DIU Voluntary Service Club as part of তারুণ্যের মহোৎসব-২০২৫."
-  }
-]
 }

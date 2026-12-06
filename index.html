@@ -34,6 +34,7 @@
           <a href="#education">Education</a>
           <a href="#courses">Courses</a>
           <a href="#clubs">Clubs</a>
+          <a href="#certificates">Certificates</a>
           <a href="#photography">Photography</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -356,6 +357,42 @@
         </div>
       </section>
 
+      <!-- Certificates & Workshops Section -->
+      <section class="section" id="certificates">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Credentials & Recognition</span>
+            <h2 class="section-title">Certificates & Workshops</h2>
+            <p class="section-subtitle">
+              Verified technical courses, university workshops, and leadership
+              recognitions. Click any card to view full screen.
+            </p>
+          </div>
+
+          <div class="filter-tabs cert-tabs" id="certFilterTabs">
+            <button class="filter-btn active" data-cert-cat="all">
+              All Certificates (6)
+            </button>
+            <button class="filter-btn" data-cert-cat="Technical">
+              Technical
+            </button>
+            <button class="filter-btn" data-cert-cat="Leadership & Volunteering">
+              Leadership & Volunteering
+            </button>
+            <button class="filter-btn" data-cert-cat="Academic & Seminar">
+              Academic & Seminar
+            </button>
+            <button class="filter-btn" data-cert-cat="Sports & Volunteering">
+              Sports & Volunteering
+            </button>
+          </div>
+
+          <div class="cert-grid" id="certGrid">
+            <!-- Dynamically populated from data.json -->
+          </div>
+        </div>
+      </section>
+
       <!-- Hobby Photography Gallery -->
       <section class="section" id="photography">
         <div class="container">
@@ -550,32 +587,6 @@
         </form>
       </div>
     </div>
-    <section class="section" id="certificates">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Credentials & Recognition</span>
-          <h2 class="section-title">Certificates & Workshops</h2>
-          <p class="section-subtitle">
-            Click any certificate card to view it in full screen.
-          </p>
-        </div>
-
-        <div class="filter-tabs" id="certFilterTabs">
-          <button class="filter-btn active" data-cert-cat="all">
-            All Certificates (5)
-          </button>
-          <button class="filter-btn" data-cert-cat="Technical">Technical</button>
-          <button class="filter-btn" data-cert-cat="Leadership & Volunteering">
-            Leadership & Volunteering
-          </button>
-          <button class="filter-btn" data-cert-cat="Academic & Seminar">
-            Academic & Seminar
-          </button>
-        </div>
-
-        <div class="cert-grid" id="certGrid"></div>
-      </div>
-    </section>
 
     <script src="script.js"></script>
   </body>

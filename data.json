@@ -583,11 +583,22 @@
     },
     {
       "id": 5,
+      "title": "Free SQL Certification Course",
+      "issuer": "Intellipaat Academy",
+      "category": "Technical",
+      "date": "March 25, 2026",
+      "badgeType": "Completion",
+      "credentialId": "31679-619-336430",
+      "image": "assets/certificates/cert-intellipaat-sql.jpg",
+      "description": "Successfully completed the SQL Certification Course from Intellipaat Academy covering database querying and relational data fundamentals."
+    },
+    {
+      "id": 6,
       "title": "Marathon 2025",
       "issuer": "DIU Voluntary Service Club",
       "category": "Sports & Volunteering",
       "date": "2025",
-      "badgeType": "Completion",
+      "badgeType": "Participation",
       "credentialId": "DIU-MARATHON-2025",
       "image": "assets/certificates/cert-marathon-2025.jpeg",
       "description": "Completed the Marathon Run organized by DIU Voluntary Service Club as part of Tarunner Mohotsob 2025."

@@ -548,6 +548,74 @@ const FALLBACK_DATA = {
         "Tall palm tree silhouette standing against a deep purple-blue evening sky.",
     },
   ],
+  certifications: [
+      {
+          "id": 1,
+          "title": "Introduction to Linux (LFS101)",
+          "issuer": "The Linux Foundation",
+          "category": "Technical",
+          "date": "November 13, 2026",
+          "badgeType": "Completion",
+          "credentialId": "LF-c2ztryrsed",
+          "image": "assets/certificates/cert-linux-lfs101.png",
+          "description": "Completed The Linux Foundation's LFS101 course covering Linux command-line fundamentals and open-source workflows."
+      },
+      {
+          "id": 2,
+          "title": "Cyber Security Career Roadmap Workshop",
+          "issuer": "Cyber Security Centre (CSC), DIU",
+          "category": "Technical",
+          "date": "October 13, 2026",
+          "badgeType": "Participation",
+          "credentialId": "DIU-CSC-2026",
+          "image": "assets/certificates/cert-csc-workshop.png",
+          "description": "Actively participated in the Cyber Security Career Roadmap Workshop organized by CSC at Daffodil International University."
+      },
+      {
+          "id": 3,
+          "title": "Volunteer — Day Long Seminar on Career Planning Roadmap",
+          "issuer": "Dept. of SWE, Daffodil International University",
+          "category": "Leadership & Volunteering",
+          "date": "April 16, 2026",
+          "badgeType": "Appreciation",
+          "credentialId": "DIU-SWE-VOL-2026",
+          "image": "assets/certificates/cert-seminar-volunteer.png",
+          "description": "Recognized with a Certificate of Appreciation for valuable support and dedication as an event volunteer at DIU."
+      },
+      {
+          "id": 4,
+          "title": "Day Long Seminar on Career Planning Roadmap",
+          "issuer": "Dept. of SWE, Daffodil International University",
+          "category": "Academic & Seminar",
+          "date": "April 16, 2026",
+          "badgeType": "Achievement",
+          "credentialId": "DIU-SWE-ACH-2026",
+          "image": "assets/certificates/cert-seminar-participant.png",
+          "description": "Awarded a Certificate of Achievement for active participation in the Day Long Seminar on Career Planning Roadmap."
+      },
+      {
+          "id": 5,
+          "title": "Free SQL Certification Course",
+          "issuer": "Intellipaat Academy",
+          "category": "Technical",
+          "date": "March 25, 2026",
+          "badgeType": "Completion",
+          "credentialId": "31679-619-336430",
+          "image": "assets/certificates/cert-intellipaat-sql.jpg",
+          "description": "Successfully completed the SQL Certification Course from Intellipaat Academy covering database querying and relational data fundamentals."
+      },
+      {
+          "id": 6,
+          "title": "Marathon 2025",
+          "issuer": "DIU Voluntary Service Club",
+          "category": "Sports & Volunteering",
+          "date": "2025",
+          "badgeType": "Participation",
+          "credentialId": "DIU-MARATHON-2025",
+          "image": "assets/certificates/cert-marathon-2025.jpeg",
+          "description": "Completed the Marathon Run organized by DIU Voluntary Service Club as part of Tarunner Mohotsob 2025."
+      }
+  ],
 };
 
 let portfolioData = FALLBACK_DATA;
@@ -695,7 +763,10 @@ function renderPortfolio(data) {
     })
     .join("");
 
-  // 7. Photography Gallery
+  // 7. Certificates & Workshops
+  renderCertificates(data.certifications || [], "all");
+
+  // 8. Photography Gallery
   renderPhotography(data.photography, "all");
 }
 
@@ -832,6 +903,18 @@ function setupInteractions() {
   searchInput.addEventListener("input", (e) => {
     courseSearchQuery = e.target.value;
     renderCoursesStream(portfolioData.courses);
+  });
+
+  // Certificate Category Filters
+  document.querySelectorAll("#certFilterTabs .filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document
+        .querySelectorAll("#certFilterTabs .filter-btn")
+        .forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      const cat = btn.getAttribute("data-cert-cat");
+      renderCertificates(portfolioData.certifications || [], cat);
+    });
   });
 
   // Photography Category Filters
@@ -1063,13 +1146,20 @@ function generateAIResponse(query, data) {
 function renderCertificates(certs, category) {
   const certGrid = document.getElementById("certGrid");
   if (!certGrid) return;
-  const list = category === "all" ? certs : certs.filter((c) => c.category === category);
+  const list =
+    category === "all" ? certs : certs.filter((c) => c.category === category);
+
+  if (list.length === 0) {
+    certGrid.innerHTML = `<p style="text-align:center; padding: 1.5rem; color: var(--text-secondary);">No certificates found in this category.</p>`;
+    return;
+  }
 
   certGrid.innerHTML = list
     .map(
       (cert) => `
     <article class="cert-card" data-cert-id="${cert.id}">
       <div class="cert-thumb">
+        <span class="cert-badge">${cert.badgeType}</span>
         <img src="${cert.image}" alt="${cert.title}" loading="lazy" />
       </div>
       <div class="cert-body">
@@ -1092,7 +1182,7 @@ function renderCertificates(certs, category) {
           image: item.image,
           title: item.title,
           category: `${item.issuer} • ${item.date}`,
-          caption: item.description,
+          caption: `${item.description} (Credential ID: ${item.credentialId})`,
         });
       }
     });
